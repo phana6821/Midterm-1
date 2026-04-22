@@ -36,8 +36,8 @@ document.addEventListener('DOMContentLoaded', function () {
 
     function calculate(amount, duration, rate, startDate) {
 
-        const payEvery       = 3;                       // pay principal every 3 months
-        const priceOfMonth = amount / duration;     // equal share of principal per month
+        const payEvery       = 3;                       
+        const priceOfMonth = amount / duration;     
         let   balance        = amount;
         let   data           = [];
 

@@ -1,4 +1,4 @@
-/* Reset and Base Styles */
+
 * {
     margin: 0;
     padding: 0;
@@ -82,6 +82,7 @@ body {
 }
 
 .logout-btn {
+    gap : 10px;
     display: flex;
     align-items: center;
     padding: 12px 20px;
